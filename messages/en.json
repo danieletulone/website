@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "work": "Work",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "home": {
+    "greeting": "Hey, I'm Daniele",
+    "role": "Software Architect & CTO",
+    "description": "I build scalable systems, lead engineering teams, and share what I learn along the way. Focused on clean architecture, developer experience, and shipping products that matter.",
+    "featuredWork": "Featured Work",
+    "latestPosts": "Latest Posts",
+    "viewAll": "View All",
+    "viewProject": "View Project",
+    "readMore": "Read More"
+  },
+  "about": {
+    "title": "About",
+    "intro": "I'm a Software Architect and CTO with a passion for building products that scale. I specialize in full-stack development, system design, and leading engineering teams.",
+    "background": "Background",
+    "backgroundText": "With years of experience across startups and scale-ups, I've worn many hats — from writing the first line of code to defining technical strategy at the C-level. I believe great software comes from great teams, clear thinking, and relentless iteration.",
+    "skills": "Skills & Expertise",
+    "philosophy": "Philosophy",
+    "philosophyText": "I believe in pragmatic architecture — not over-engineering, not under-engineering. The best code is the code you don't have to write. I value developer experience, fast feedback loops, and shipping early and often.",
+    "currently": "Currently",
+    "currentlyText": "Leading engineering, building with AI, experimenting with Claude Code, and writing about the decisions behind the code."
+  },
+  "work": {
+    "title": "Work",
+    "subtitle": "A selection of projects I've built, led, or contributed to.",
+    "viewProject": "View Project",
+    "visitSite": "Visit Site",
+    "viewSource": "View Source",
+    "techStack": "Tech Stack",
+    "overview": "Overview",
+    "challenges": "Challenges",
+    "results": "Results"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Thoughts on architecture, engineering leadership, and the craft of building software.",
+    "readMore": "Read More",
+    "minRead": "min read",
+    "backToBlog": "Back to Blog",
+    "publishedOn": "Published on",
+    "allPosts": "All Posts",
+    "categories": {
+      "all": "All",
+      "architecture": "Architecture",
+      "leadership": "Leadership",
+      "claudeCode": "Claude Code",
+      "devExperience": "Dev Experience",
+      "fullstack": "Full Stack"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have a project in mind, want to collaborate, or just want to say hi? Drop me a message.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "socials": "Or find me on",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "your@email.com",
+    "messagePlaceholder": "Tell me about your project..."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "built": "Built with Next.js & Claude Code"
+  },
+  "notFound": {
+    "title": "404",
+    "message": "This page doesn't exist or has been moved.",
+    "backHome": "Back to Home"
+  }
+}

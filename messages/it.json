@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Chi Sono",
+    "work": "Lavori",
+    "blog": "Blog",
+    "contact": "Contatti"
+  },
+  "home": {
+    "greeting": "Ciao, sono Daniele",
+    "role": "Software Architect & CTO",
+    "description": "Costruisco sistemi scalabili, guido team di ingegneri e condivido quello che imparo lungo il percorso. Focus su architettura pulita, developer experience e prodotti che contano.",
+    "featuredWork": "Lavori in Evidenza",
+    "latestPosts": "Ultimi Articoli",
+    "viewAll": "Vedi Tutti",
+    "viewProject": "Vedi Progetto",
+    "readMore": "Leggi di Pi\u00f9"
+  },
+  "about": {
+    "title": "Chi Sono",
+    "intro": "Sono un Software Architect e CTO con la passione per la costruzione di prodotti scalabili. Mi specializzo in sviluppo full-stack, system design e nella guida di team di ingegneri.",
+    "background": "Background",
+    "backgroundText": "Con anni di esperienza tra startup e scale-up, ho ricoperto molti ruoli — dalla scrittura della prima riga di codice alla definizione della strategia tecnica a livello C-level. Credo che il grande software nasca da grandi team, pensiero chiaro e iterazione costante.",
+    "skills": "Competenze",
+    "philosophy": "Filosofia",
+    "philosophyText": "Credo nell'architettura pragmatica — n\u00e9 over-engineering, n\u00e9 under-engineering. Il miglior codice \u00e8 quello che non devi scrivere. Valorizzo la developer experience, i feedback loop rapidi e il rilasciare presto e spesso.",
+    "currently": "Attualmente",
+    "currentlyText": "Guido l'engineering, costruisco con l'AI, sperimento con Claude Code e scrivo sulle decisioni dietro il codice."
+  },
+  "work": {
+    "title": "Lavori",
+    "subtitle": "Una selezione di progetti che ho costruito, guidato o a cui ho contribuito.",
+    "viewProject": "Vedi Progetto",
+    "visitSite": "Visita Sito",
+    "viewSource": "Vedi Codice",
+    "techStack": "Tech Stack",
+    "overview": "Panoramica",
+    "challenges": "Sfide",
+    "results": "Risultati"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Pensieri su architettura, leadership ingegneristica e l'arte di costruire software.",
+    "readMore": "Leggi di Pi\u00f9",
+    "minRead": "min lettura",
+    "backToBlog": "Torna al Blog",
+    "publishedOn": "Pubblicato il",
+    "allPosts": "Tutti gli Articoli",
+    "categories": {
+      "all": "Tutti",
+      "architecture": "Architettura",
+      "leadership": "Leadership",
+      "claudeCode": "Claude Code",
+      "devExperience": "Dev Experience",
+      "fullstack": "Full Stack"
+    }
+  },
+  "contact": {
+    "title": "Contattami",
+    "subtitle": "Hai un progetto in mente, vuoi collaborare o semplicemente salutare? Scrivimi.",
+    "name": "Nome",
+    "email": "Email",
+    "message": "Messaggio",
+    "send": "Invia Messaggio",
+    "socials": "Oppure trovami su",
+    "namePlaceholder": "Il tuo nome",
+    "emailPlaceholder": "tua@email.com",
+    "messagePlaceholder": "Raccontami del tuo progetto..."
+  },
+  "footer": {
+    "rights": "Tutti i diritti riservati.",
+    "built": "Costruito con Next.js & Claude Code"
+  },
+  "notFound": {
+    "title": "404",
+    "message": "Questa pagina non esiste o \u00e8 stata spostata.",
+    "backHome": "Torna alla Home"
+  }
+}
